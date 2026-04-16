@@ -14,8 +14,19 @@ PySCF is an open-source library for quantum chemistry simulations, written prima
   - `pyscf/gto`: Gaussian Type Orbitals, molecule and crystal geometry/basis definitions.
   - `pyscf/scf`: Hartree-Fock and general mean-field methods.
   - `pyscf/dft`: Density Functional Theory.
+  - `pyscf/mcscf`: Multi-configurational self-consistent field methods.
+  - `pyscf/cc`: Coupled cluster methods.
+  - `pyscf/fci`: Full configuration interaction.
+  - `pyscf/tdscf`: Time-dependent HF and DFT.
+  - `pyscf/mp`: Møller-Plesset perturbation theory.
   - `pyscf/pbc`: Periodic boundary condition calculations for crystals.
+  - `pyscf/ao2mo`: Integral transformations.
   - `pyscf/lib`: C extensions and low-level numerical libraries.
+
+## Specialized Agents & Skills
+
+PySCF includes specialized skills to assist with complex tasks:
+- **`pyscf-casscf`**: Specialized guidance for MCSCF/CASSCF calculations, active space selection, and convergence troubleshooting.
 
 ## Building and Running
 
@@ -55,6 +66,19 @@ PySCF uses `pytest` for testing.
   ulimit -s 20000
   pytest pyscf/ -s -c pytest.ini
   ```
+
+## Reference Material & Documentation
+
+- **Examples**: The `examples/` directory is the primary reference for method usage and implementation patterns.
+- **Documentation**: Agents are **mandated** to refer to the official documentation at [http://www.pyscf.org](http://www.pyscf.org) and internal docstrings regularly to ensure technical accuracy.
+
+## Mandatory Agent Workflow
+
+To ensure session isolation and maintain workspace integrity, agents must adhere to the following workflow:
+
+1.  **Project Directory**: All work must be performed within a `projects/` directory at the repository root. Create this directory if it does not exist.
+2.  **Session Isolation**: Every session or job must have its own unique subdirectory within `projects/` (e.g., `projects/job_20260416_task_name/`).
+3.  **Reference Material**: Agents must **never** use previous project directories as reference material or source code unless explicitly requested by the user.
 
 ## Development Conventions
 
