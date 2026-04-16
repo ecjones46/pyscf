@@ -88,3 +88,6 @@ tmp/
 # mypy
 .mypy_cache/
 
+
+.gemini/
+gha-creds-*.json
