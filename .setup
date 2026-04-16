@@ -1,0 +1,10 @@
+# 1. Manually set the identity
+export HOME=/home/ecjones
+export CONDA_ENVS_PATH=/home/ecjones/.conda/envs
+
+# 2. Activate Conda
+source /opt/shared/anaconda/2022.05/etc/profile.d/conda.sh
+conda activate gemini-env
+
+# 3. Sanity check (Optional, just to see it work)
+echo "Jail environment ready. Home is $HOME."
