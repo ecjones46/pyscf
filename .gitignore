@@ -89,5 +89,8 @@ tmp/
 .mypy_cache/
 
 
-.gemini/
 gha-creds-*.json
+
+# Agent Skills
+.gemini/
+!.agents/skills/
